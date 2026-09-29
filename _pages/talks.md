@@ -5,6 +5,7 @@ permalink: /talks/
 author_profile: true
 ---
 ## Incoming Talks
+1. **TBA** (<ins>Invited</ins>). *[Extreme Value Analysis 2027](https://hecsciencesdecision.github.io/eva2027/)*. July 5, 2027, Montréal, Canada.
 
 ## Past Talks
 1. **Ça dépend de quoi? Une introduction à la modélisation multivariée**. *[Séminaires - Horizons Mathématiques (UQTR)](https://mathopo.ca/fr/seminars)*. September 24, 2026, Trois-Rivière, Canada.
